@@ -1,0 +1,121 @@
+@font-face  {
+    font-family: 'BigParty';
+    src: url('BigParty/BigParty.ttf') format('truetype');
+    src: url('BigParty/BigParty.woff') format('woff');
+    src: url('BigParty/BigParty.otf') format('opentype');
+    src: url('BigParty/BigParty.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* CSS Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'BigParty', Arial, sans-serif;
+    background-color: #2D2926;
+    color: #ED6F63;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #171717;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'BigParty', Arial, sans-serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: rgb(233, 138, 138);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #4da6ff;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color:#2D2926;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+p {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: #ED6F63;
+}
+
+/* 3x2 Image Grid */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
