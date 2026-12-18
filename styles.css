@@ -81,7 +81,7 @@ p {
     color: #ED6F63;
 }
 
-/* 3x2 Image Grid */
+/* 3x3 Image Grid */
 .photo-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
